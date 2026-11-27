@@ -16,6 +16,13 @@
   </url>
   
   <url>
+    <loc>https://lionel-ragot.github.io/LR-blog.github.io/tags/croissance/</loc>
+    <lastmod>2026-11-27T12:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  
+  <url>
     <loc>https://lionel-ragot.github.io/LR-blog.github.io/categories/energie/</loc>
     <lastmod>2026-11-27T12:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
@@ -44,7 +51,42 @@
   </url>
   
   <url>
+    <loc>https://lionel-ragot.github.io/LR-blog.github.io/categories/immigration/</loc>
+    <lastmod>2026-11-27T12:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  
+  <url>
+    <loc>https://lionel-ragot.github.io/LR-blog.github.io/posts/2026-11-27-post-immigration-enrichit/</loc>
+    <lastmod>2026-11-27T12:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  
+  <url>
+    <loc>https://lionel-ragot.github.io/LR-blog.github.io/tags/immigr%C3%A9s/</loc>
+    <lastmod>2026-11-27T12:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  
+  <url>
+    <loc>https://lionel-ragot.github.io/LR-blog.github.io/tags/innovation/</loc>
+    <lastmod>2026-11-27T12:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  
+  <url>
     <loc>https://lionel-ragot.github.io/LR-blog.github.io/posts/</loc>
+    <lastmod>2026-11-27T12:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  
+  <url>
+    <loc>https://lionel-ragot.github.io/LR-blog.github.io/tags/productivit%C3%A9/</loc>
     <lastmod>2026-11-27T12:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
@@ -157,20 +199,6 @@
   
   <url>
     <loc>https://lionel-ragot.github.io/LR-blog.github.io/tags/covid19/</loc>
-    <lastmod>2022-08-06T19:19:50+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  
-  <url>
-    <loc>https://lionel-ragot.github.io/LR-blog.github.io/categories/immigration/</loc>
-    <lastmod>2022-08-06T19:19:50+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  
-  <url>
-    <loc>https://lionel-ragot.github.io/LR-blog.github.io/tags/immigr%C3%A9s/</loc>
     <lastmod>2022-08-06T19:19:50+00:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
