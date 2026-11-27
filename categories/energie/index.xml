@@ -6,17 +6,46 @@
     <description>Recent content in Energie on  &#39;We must know — we will know!&#39; D. Hilbert </description>
     <generator>Hugo -- gohugo.io</generator>
     <language>fr</language>
+    <managingEditor>lragot@parisnanterre.fr (Lionel Ragot)</managingEditor>
+    <webMaster>lragot@parisnanterre.fr (Lionel Ragot)</webMaster>
     <copyright>Lionel Ragot</copyright>
-    <lastBuildDate>Wed, 01 Jun 2022 00:00:00 +0200</lastBuildDate>
+    <lastBuildDate>Fri, 27 Nov 2026 00:00:00 +0100</lastBuildDate>
     
         <atom:link href="https://lionel-ragot.github.io/LR-blog.github.io/categories/energie/index.xml" rel="self" type="application/rss+xml" />
     
     
     <item>
+      <title>Du gaz russe au marché mondial du GNL - la nouvelle vulnérabilité de l&#39;Union européenne</title>
+      <link>https://lionel-ragot.github.io/LR-blog.github.io/posts/2026-11-27-post-gaz-gnl-cepii/</link>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0100</pubDate>
+      <author>lragot@parisnanterre.fr (Lionel Ragot)</author>
+      <guid>https://lionel-ragot.github.io/LR-blog.github.io/posts/2026-11-27-post-gaz-gnl-cepii/</guid>
+      
+        <description>&lt;div style=&#34;text-align: justify&#34;&gt; En trois ans, l’Union européenne s’est défaite de l’essentiel du gaz russe sans subir de rupture d’approvisionnement majeure. Mais la diversification a-t-elle supprimé la vulnérabilité énergétique de l’Europe, ou l’a-t-elle simplement déplacée ? &lt;/div&gt;
+&lt;DIV align=&#34;justify&#34;&gt; Dans un &lt;a href=&#34;https://www.cepii.fr/CEPII/fr/publications/pb/abstract.asp?NoDoc=15157&#34; target=&#34;_blank&#34;&gt;Policy Brief du Cepii&lt;/a&gt;, avec Carl Grekou et Valérie Mignon, nous prolongeons le travail mené quelques mois après le début de l’invasion de l’Ukraine (&lt;a href=&#34;https://lionel-ragot.github.io/LR-blog.github.io/posts/2022-08-04-post-ukraine-cepii/&#34;&gt;Guerre en Ukraine - Bouleversements et défis énergétiques en Europe&lt;/a&gt;) en dressant le bilan de la reconfiguration accomplie depuis. Les livraisons russes par gazoduc ont reculé de près de 90 % et ont été remplacées par du gaz naturel liquéfié (GNL), dont la part dans les entrées primaires de gaz de l’UE est passée d’environ 20 % en 2021 à 46 % en 2025. La dépendance n’a pas disparu, elle a changé de nature : le risque d’hier était celui du robinet que l’on ferme, celui d’aujourd’hui est celui de prix qui s’envolent. &lt;/DIV&gt;
+&lt;br /&gt;
+&lt;DIV align=&#34;justify&#34;&gt; Nous établissons ce diagnostic par deux voies indépendantes qui convergent. La première suit les flux physiques : le centre de gravité gazier de l’UE s’est déplacé d’au moins 329 km vers le sud-ouest, des grands points d’entrée par gazoduc de l’Est (Nord Stream, Yamal, transit ukrainien) vers les terminaux méthaniers des façades atlantique et méditerranéenne, et les flux internes irriguent désormais le continent depuis ces terminaux. Le système reste pourtant fragile : l’assouplissement en 2025 de la cible de remplissage des stockages (plancher ramené de fait à 75 %) a conduit à un taux de 28 % au creux de mars 2026, reflet d’un arbitrage délibéré entre sécurité et coût plutôt que d’un échec technique. La seconde voie suit les prix : l’analyse économétrique montre un rapprochement durable du prix européen (TTF) avec le benchmark asiatique (JKM) et un renforcement de la transmission des chocs entre les deux continents, tandis que le Henry Hub américain reste décorrélé. &lt;/DIV&gt;
+&lt;br /&gt;
+&lt;DIV align=&#34;justify&#34;&gt; La crise du détroit d’Ormuz, au printemps 2026, a constitué le premier test de résistance grandeur nature de ce nouveau système. Alors que le gaz transitant par Ormuz ne représentait qu’environ 10 % des importations européennes de GNL, le TTF a bondi de près de moitié dès l’arrêt de la production qatarie, sous le seul effet de la concurrence mondiale pour les cargaisons disponibles. D’épicentre du choc en 2022, l’UE est devenue en 2026 la périphérie entraînée d’un choc mondial. La France, premier importateur européen de GNL, en offre une illustration emblématique avec la suspension, par force majeure, du contrat de long terme conclu entre TotalEnergies et QatarEnergy dont les livraisons à Fos-Cavaou devaient débuter cette année. Nous en tirons trois recommandations pour la France et l’UE : &lt;/DIV&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;div style=&#34;text-align: justify&#34;&gt; diversifier les approvisionnements au-delà du duo Qatar–États-Unis, par des contrats de long terme délibérément répartis, &lt;/div&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;div style=&#34;text-align: justify&#34;&gt; gérer la dépendance au GNL américain sans en faire un levier politique subi, en distinguant contrats de long terme et achats au comptant, &lt;/div&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;div style=&#34;text-align: justify&#34;&gt; protéger la résilience industrielle, la chimie au premier chef, face à la volatilité des prix mondiaux. &lt;/div&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</description>
+      
+    </item>
+    
+    <item>
       <title>Guerre en Ukraine - Bouleversements et défis énergétiques en Europe</title>
       <link>https://lionel-ragot.github.io/LR-blog.github.io/posts/2022-08-04-post-ukraine-cepii/</link>
       <pubDate>Wed, 01 Jun 2022 00:00:00 +0200</pubDate>
-      
+      <author>lragot@parisnanterre.fr (Lionel Ragot)</author>
       <guid>https://lionel-ragot.github.io/LR-blog.github.io/posts/2022-08-04-post-ukraine-cepii/</guid>
       
         <description>&lt;div style=&#34;text-align: justify&#34;&gt; La guerre en Ukraine provoque de multiples bouleversements, parmi lesquels la scène énergétique occupe une place de premier plan. L’Europe, très fortement dépendante des hydrocarbures russes, est tout particulièrement touchée. &lt;/div&gt;
@@ -33,8 +62,8 @@ et Olivier Massol, nous avons analysé les enjeux et défis, pour l’Europe, du
 &lt;br /&gt;
 &lt;div style=&#34;text-align: justify&#34;&gt; Vous pouvez également regarder la vidéo Youtube que nous avons réalisé avec Valérie Mignon pour le laboratoire Economix, dans laquelle nous reprenons les éléments exposés dans le Policy Brief. &lt;/div&gt;
 &lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;
-      &lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/A_-07rkfYOM?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;
-    &lt;/div&gt;</description>
+			&lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/A_-07rkfYOM?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;
+		&lt;/div&gt;</description>
       
     </item>
     

@@ -3,14 +3,63 @@
   
   <url>
     <loc>https://lionel-ragot.github.io/LR-blog.github.io/</loc>
-    <lastmod>2025-09-08T16:23:46+00:00</lastmod>
+    <lastmod>2026-11-27T12:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   
   <url>
     <loc>https://lionel-ragot.github.io/LR-blog.github.io/categories/</loc>
-    <lastmod>2025-09-08T16:23:46+00:00</lastmod>
+    <lastmod>2026-11-27T12:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  
+  <url>
+    <loc>https://lionel-ragot.github.io/LR-blog.github.io/categories/energie/</loc>
+    <lastmod>2026-11-27T12:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  
+  <url>
+    <loc>https://lionel-ragot.github.io/LR-blog.github.io/tags/gaz/</loc>
+    <lastmod>2026-11-27T12:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  
+  <url>
+    <loc>https://lionel-ragot.github.io/LR-blog.github.io/posts/2026-11-27-post-gaz-gnl-cepii/</loc>
+    <lastmod>2026-11-27T12:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  
+  <url>
+    <loc>https://lionel-ragot.github.io/LR-blog.github.io/tags/gnl/</loc>
+    <lastmod>2026-11-27T12:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  
+  <url>
+    <loc>https://lionel-ragot.github.io/LR-blog.github.io/posts/</loc>
+    <lastmod>2026-11-27T12:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  
+  <url>
+    <loc>https://lionel-ragot.github.io/LR-blog.github.io/tags/</loc>
+    <lastmod>2026-11-27T12:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  
+  <url>
+    <loc>https://lionel-ragot.github.io/LR-blog.github.io/tags/ukraine/</loc>
+    <lastmod>2026-11-27T12:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -38,20 +87,6 @@
   
   <url>
     <loc>https://lionel-ragot.github.io/LR-blog.github.io/tags/d%C3%A9croissance/</loc>
-    <lastmod>2025-09-08T16:23:46+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  
-  <url>
-    <loc>https://lionel-ragot.github.io/LR-blog.github.io/posts/</loc>
-    <lastmod>2025-09-08T16:23:46+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  
-  <url>
-    <loc>https://lionel-ragot.github.io/LR-blog.github.io/tags/</loc>
     <lastmod>2025-09-08T16:23:46+00:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
@@ -109,20 +144,6 @@
   <url>
     <loc>https://lionel-ragot.github.io/LR-blog.github.io/categories/environnement/</loc>
     <lastmod>2022-08-04T16:23:46+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  
-  <url>
-    <loc>https://lionel-ragot.github.io/LR-blog.github.io/categories/energie/</loc>
-    <lastmod>2022-08-06T19:30:15+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  
-  <url>
-    <loc>https://lionel-ragot.github.io/LR-blog.github.io/tags/ukraine/</loc>
-    <lastmod>2022-08-06T19:30:15+00:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
